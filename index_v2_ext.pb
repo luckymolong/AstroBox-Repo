@@ -1,4 +1,4 @@
- jId�@��?賊��*r��?m0��xM��Z7�e��
+ Y��P���+>o�ʢ��ʜ�w,�3����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1902,9 +1902,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 me.hixiaomi.bench人类极限	quick_app"Hiqming*"astrobox-resource-com-huohua-bench271394e0:media/logo.pngB*media/fba8e9f448af18d5b1b06f404604537a.jpgJ游戏J反应J认知J	小游戏J合集J离线RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
-glazeuiGlaze UI 风格图标包res_pack"
-shantuskat*astrobox-resource-glazeui23279621:media/画板 35.pngBmedia/介个.pngJ	图标包J玻璃J	资源包JiosJ苹果JglazeJ风格J琉璃RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 candyuiCandy UI 风格图标包res_pack"
 shantuskat*astrobox-resource-candyui2d18d7c2:media/画板 3(2).pngBmedia/介个.pngJ风格J	图标包JcandyJ糖果J山荼JuiJ个性J主题J	喵喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcb
@@ -4962,4 +4959,9 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 cn.qihe.miside米塔 MiSide	quick_app"
 qihe114514* astrobox-resource-cn-qihe-miside256c42b8:!media/米塔-商店图标-192.pngBmedia/封面-1200x800.jpgJ米塔JMiSideJ3DJ游戏J原生J动漫J剧情JkernJ解密J模块J冒险J移植J
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+force_paidp�
+com.chihuan.pressstart请按下开始键	quick_app"ChiHuan0807*(astrobox-resource-com-chihuan-pressstart2adde2ce:.media/74b5e695-3f23-4e93-8819-3b555ffef1f5.pngBmedia/cover.pngJ蔚蓝档案J游戏JkernJ池焕J游戏开发部RxiaomiZxmb10pb
+force_paidp�
+glazeuiGlaze UI 风格图标包res_pack"
+shantuskat*astrobox-resource-glazeui2fa70e69:media/画板 35.webpBmedia/介个.pngJ	图标包J玻璃J	资源包JiosJ苹果JglazeJ风格J琉璃RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pb
 force_paidp
